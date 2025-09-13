@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> <meta http-equiv="X-UA-Compatible" content="ie=edge">
+<title>Cybromatech Technology Pvt Ltd</title>
+ <!-- Favicon -->
+ <link href="Images/icon.png" rel="icon">
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+<!-- Animate CSS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
+<!-- Icon Font Stylesheet -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+<!-- Libraries Stylesheet -->
+<link href="lib/animate/animate.min.css" rel="stylesheet">
+<link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+<!-- Customized Bootstrap Stylesheet -->
+<link href="css/bootstrap.min.css" rel="stylesheet">
+
+
+
+
+<style>
+/* General Styles */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+nav.navbar {
+  background: black;
+}
+
+nav .navbar-nav .nav-link {
+  color: #fff;
+  font-size: 1.2rem;
+  margin-right: 1rem;
+  transition: color 0.3s;
+}
+
+nav .navbar-nav .nav-link:hover {
+  color: rgb(90, 4, 249);
+}
+
+.hero-header {
+  background-color: #f8f9fa; /* Light background */
+}
+
+.testimonial.active {
+  display: block;
+}
+
+.testimonial p {
+  font-size: 1.2em;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.testimonial h4 {
+  font-size: 1em;
+  color: #777;
+}
+
+.testimonial-nav button {
+  background-color: #007BFF;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  padding: 10px 15px;
+  margin: 10px;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.3s ease;
+}
+
+.testimonial-nav button:hover {
+  background-color: #0056b3;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.services-enhanced {
+  position: relative;
+  z-index: 2; /* Ensure it's above any background video */
+  padding-top: 80px; /* Space for visibility */
+  padding-bottom: 80px;
+}
+
+.services-enhanced .text-center h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: #0d6efd;
+}
+
+.services-enhanced .text-center h5 {
+  font-size: 1.1rem;
+  max-width: 700px;
+  margin: 0 auto;
+  color: hsl(0, 99%, 49%);
+}
+
+@media screen and (max-width: 768px) {
+  .services-enhanced .text-center h2 {
+    font-size: 2rem;
+  }
+
+  .services-enhanced .text-center h5 {
+    font-size: 1rem;
+    padding: 0 10px;
+  }
+}
+
+
+/* ⭐ Magic Service Highlight (clicked) */
+.service-card.clicked {
+  border: 2px solid #007bff;
+  background-color: rgba(0, 123, 255, 0.05);
+  transition: all 0.3s ease;
+}
+
+/* Optional popup animation */
+.popup-fade {
+  animation: fadeIn 0.6s ease forwards;
+}
+
+/* Hover effect just in case */
+.service-card:hover {
+  box-shadow: 0 10px 25px rgba(0, 123, 255, 0.15);
+  transform: translateY(-5px);
+  transition: all 0.3s ease;
+}
+
+     /* Flex container for contact info and map */
+     .contact-map-section {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            padding: 20px;
+            margin: 20px 0;
+            background-color: #f1f1f1;
+        }
+
+        /* Contact info style */
+        .contact-info {
+            max-width: 500px;
+            margin-right: 20px;
+        }
+
+        .contact-info a {
+            color: #007bff;
+            text-decoration: none;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        .office-address {
+            margin-top: 20px;
+            font-size: 14px;
+        }
+
+        /* Map container style */
+        #wrapper-9cd199b9cc5410cd3b1ad21cab2e54d3 {
+            flex: 1;
+            max-width: 800px;
+            height: auto;
+        }
+
+        #map-9cd199b9cc5410cd3b1ad21cab2e54d3 {
+            width: 100%;
+            height: 0;
+            padding-bottom: 75%; /* Maintain the aspect ratio */
+            position: relative;
+        }
+
+
+    .footer {
+            background-color: #222; /* Dark background */
+            color: #fff; /* Light text for contrast */
+            text-align: center;
+            padding: 20px 10px;
+        }
+
+        .footer p {
+            margin: 0;
+            font-size: 0.9rem;
+        }
+
+        .social-icons {
+            margin-top: 10px;
+        }
+
+        .social-icons a {
+            margin: 0 10px;
+            display: inline-block;
+            transition: transform 0.3s ease, opacity 0.3s ease;
+        }
+
+        .social-icons img {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .social-icons a:hover img {
+            transform: scale(1.2);
+            box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .social-icons a:focus {
+            outline: none;
+            transform: scale(1.2);
+        }
+
+        @media (max-width: 768px) {
+            .social-icons img {
+                width: 25px;
+                height: 25px;
+            }
+        }
+
+    /* Scroll to Top button style */
+    .scroll-to-top {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        display: none; /* Hidden by default */
+        background-color: #333;
+        color: #fff;
+        border: none;
+        padding: 10px 15px;
+        cursor: pointer;
+        border-radius: 5px;
+    }
+
+    .scroll-to-top:hover {
+        background-color: #555;
+    }
+
+    /* Social media icon responsiveness */
+    .social-icons img {
+        width: 30px;
+        height: 30px;
+        transition: transform 0.3s;
+    }
+
+    .social-icons img:hover {
+        transform: scale(1.1);
+    }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#top">
+                <img src="Images/icon.png" alt="Logo" height="40">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="services.html">Services</a>
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a class="nav-link" href="career.html">Career</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="ContactUS.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+ <!-- AOS CSS & Bootstrap Icons (add in <head> if not already) -->
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+<!-- Enhanced Our Services Section -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<style>
+  .services-enhanced {
+    position: relative;
+    z-index: 2;
+    background: linear-gradient(to bottom right, #f0f8ff, #e6f0ff);
+    padding: 80px 0;
+  }
+
+  .services-enhanced .text-center h2 {
+    font-size: 2.8rem;
+    color: #22025f;
+    animation: pulseText 1.5s ease-in-out infinite alternate;
+  }
+
+  .services-enhanced .text-center h5 {
+    font-size: 1.2rem;
+    max-width: 720px;
+    margin: 0 auto;
+    color: #001418;
+  }
+
+  .service-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+  }
+
+  .service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+  }
+
+  .icon-circle {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #007bff, #00c6ff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+    color: white;
+    font-size: 2rem;
+  }
+
+  .title-box {
+    background: #007bff;
+    color: white;
+    padding: 10px;
+    margin-bottom: 15px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    border-radius: 8px;
+  }
+
+  .card-text {
+    font-weight: 600;
+    font-size: 0.95rem;
+  }
+
+  .card-img-bottom {
+    border-top: 1px solid #ddd;
+    border-radius: 0 0 12px 12px;
+    max-height: 180px;
+    object-fit: cover;
+  }
+
+  .glow-btn {
+    animation: pulseBtn 2s infinite;
+    box-shadow: 0 0 0 0 rgba(13, 110, 253, 0.7);
+    transition: box-shadow 0.3s ease;
+  }
+
+  .glow-btn:hover {
+    box-shadow: 0 0 20px 5px rgba(14, 2, 49, 0.6);
+  }
+
+  @keyframes pulseBtn {
+    0% {
+      box-shadow: 0 0 0 0 rgba(13, 110, 253, 0.7);
+    }
+    100% {
+      box-shadow: 0 0 0 10px rgba(13, 110, 253, 0);
+    }
+  }
+
+  @keyframes pulseText {
+    0% {
+      opacity: 0.9;
+    }
+    100% {
+      opacity: 1;
+    }
+  }
+</style>
+
+<section class="position-relative hero-image-section" style="padding-top: 80px;">
+  <!-- Background Image -->
+  <div class="bg-image" style="
+    background-image: url('Images/service-hero.jpg'); 
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    height: 90vh; 
+    width: 100%;">
+  </div>
+
+  <!-- Overlay Content -->
+  <div class="image-overlay d-flex align-items-end justify-content-start text-start" style="
+    position: absolute; 
+    top: 0; left: 0; 
+    width: 100%; 
+    height: 100%; 
+    background: rgba(0,0,0,0.4);">
+    
+    <div class="content-box text-white px-3 pb-5 ps-5">
+      <h1 class="display-4 fw-bold text-shadow">Our Services</h1>
+      <p class="lead">We deliver innovative solutions to help your business grow.</p>
+    </div>
+
+  </div>
+</section>
+
+<style>
+.text-shadow {
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+</style>
+
+<section class="services-enhanced">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-down">
+      <h2 class="fw-bold"> Our Services</h2>
+      <h5 class="fw-bold">We craft powerful software, stunning websites, and smart mobile apps — all tailored to drive your business forward</h5>
+    </div>
+
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+      <!-- Website Development -->
+      <div class="col" data-aos="zoom-in" data-aos-delay="100">
+        <div class="card h-100 border-0 service-card" data-bs-toggle="modal" data-bs-target="#modalWebsite">
+          <div class="card-body text-center">
+            <div class="icon-circle"><i class="bi bi-window"></i></div>
+            <div class="title-box">Website Development</div>
+            <p class="card-text">Static, Dynamic, E-Commerce & Personal websites — custom, responsive, and SEO-friendly to boost your brand and business.</p>
+          </div>
+          <img src="Images/WEB.webp" class="card-img-bottom" alt="Website Development">
+        </div>
+      </div>
+
+      <!-- Software Development -->
+      <div class="col" data-aos="zoom-in" data-aos-delay="200">
+        <div class="card h-100 border-0 service-card" data-bs-toggle="modal" data-bs-target="#modalSoftware">
+          <div class="card-body text-center">
+            <div class="icon-circle" style="background: linear-gradient(135deg, #198754, #00d4aa);"><i class="bi bi-cpu"></i></div>
+            <div class="title-box bg-success">Software & Testing</div>
+            <p class="card-text">Custom software solutions with end-to-end testing to ensure performance, reliability, and scalability.</p>
+          </div>
+          <img src="Images/Software Development.webp" class="card-img-bottom" alt="Software Development">
+        </div>
+      </div>
+
+      <!-- Mobile Apps -->
+      <div class="col" data-aos="zoom-in" data-aos-delay="300">
+        <div class="card h-100 border-0 service-card" data-bs-toggle="modal" data-bs-target="#modalMobile">
+          <div class="card-body text-center">
+            <div class="icon-circle" style="background: linear-gradient(135deg, #f5d061, #ff8c00);"><i class="bi bi-phone"></i></div>
+            <div class="title-box bg-warning text-dark">Mobile App Development</div>
+            <p class="card-text">We build powerful Android & iOS apps that are fast, user-friendly, and tailored to your brand’s goals.</p>
+          </div>
+          <img src="Images/Mobile app.webp" class="card-img-bottom" alt="Mobile App Development">
+        </div>
+      </div>
+
+      <!-- AI & Automation -->
+      <div class="col" data-aos="zoom-in" data-aos-delay="400">
+        <div class="card h-100 border-0 service-card" data-bs-toggle="modal" data-bs-target="#modalTesting">
+          <div class="card-body text-center">
+            <div class="icon-circle" style="background: linear-gradient(135deg, #dc3545, #ff6f61);"><i class="bi bi-bug"></i></div>
+            <div class="title-box bg-danger">AI & Automation</div>
+            <p class="card-text">AI-driven solutions like chatbots, predictive analytics, and process automation to streamline operations and unlock growth.</p>
+          </div>
+          <img src="Images/AI---.webp" class="card-img-bottom" alt="AI & Automation">
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-5" data-aos="fade-up">
+      <a href="#services" class="btn btn-primary px-4 glow-btn">Explore All Services</a>
+    </div>
+  </div>
+</section>
+
+<!-- AOS & Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>AOS.init({ duration: 1000, once: true });</script>
+
+
+
+    
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Add dynamic delay to animations
+        document.querySelectorAll('[data-delay]').forEach((el) => {
+            el.style.animationDelay = el.getAttribute('data-delay') + 'ms';
+        });
+        </script>
+     <!-- CSS -->
+<style>
+  .testimonial-section {
+    background: linear-gradient(to right, #f8f9fa, #e0f0ff);
+    padding: 60px 20px;
+    text-align: center;
+    position: relative;
+  }
+
+  .testimonial-section h2 {
+    font-size: 2.5rem;
+    color: #0d6efd;
+    margin-bottom: 40px;
+    font-weight: bold;
+    animation: fadeInDown 1s ease-in-out;
+  }
+
+  .testimonial-carousel {
+    max-width: 800px;
+    margin: 0 auto;
+    position: relative;
+  }
+
+  .testimonial {
+    display: none;
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+    font-size: 1.1rem;
+    color: #333;
+    font-weight: 500;
+    transition: opacity 0.5s ease;
+  }
+
+  .testimonial.active {
+    display: block;
+    animation: fadeIn 0.6s ease-in-out;
+  }
+
+  .testimonial h4 {
+    margin-top: 20px;
+    color: #0d6efd;
+    font-weight: bold;
+  }
+
+  .testimonial-nav {
+    margin-top: 30px;
+  }
+
+  .testimonial-nav button {
+    background-color: #0dbdfd;
+    color: white;
+    border: none;
+    font-size: 1.5rem;
+    padding: 10px 20px;
+    margin: 0 10px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+  }
+
+  .testimonial-nav button:hover {
+    background-color: #281dc6;
+    transform: scale(1.1);
+  }
+
+  @keyframes fadeIn {
+    0% {
+      opacity: 0;
+      transform: scale(0.95);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  @keyframes fadeInDown {
+    0% {
+      opacity: 0;
+      transform: translateY(-20px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Mobile Responsive */
+  @media (max-width: 576px) {
+    .testimonial {
+      font-size: 1rem;
+      padding: 20px;
+    }
+
+    .testimonial-section h2 {
+      font-size: 1.8rem;
+    }
+
+    .testimonial-nav button {
+      font-size: 1.2rem;
+      padding: 8px 16px;
+    }
+  }
+</style>
+
+<!-- HTML -->
+<section class="testimonial-section">
+  <h2>What Our Clients Say</h2>
+  <div class="testimonial-carousel">
+    <div class="testimonial active">
+      <p>"Outstanding Service! I was amazed by how smooth the process was! The team went above and beyond to ensure I got exactly what I needed. I couldn't be happier!"</p>
+      <h4>- Amol Lolage (Billing software), Pune</h4>
+    </div>
+    <div class="testimonial">
+      <p>"Exceeded Expectations! From start to finish, their professionalism and attention to detail were unmatched. The results speak for themselves!"</p>
+      <h4>- Prakash (Web Application), Mumbai</h4>
+    </div>
+    <div class="testimonial">
+      <p>"Truly Exceptional! The personalized approach and dedication to quality were evident in every interaction. I recommend them wholeheartedly!"</p>
+      <h4>- Harshda Patil (ERP Software), Pune</h4>
+    </div>
+  </div>
+  <div class="testimonial-nav">
+    <button id="prev-btn" aria-label="Previous Testimonial">&larr;</button>
+    <button id="next-btn" aria-label="Next Testimonial">&rarr;</button>
+  </div>
+</section>
+
+<!-- JavaScript -->
+<script>
+  const testimonials = document.querySelectorAll('.testimonial');
+  const prevBtn = document.getElementById('prev-btn');
+  const nextBtn = document.getElementById('next-btn');
+  let currentIndex = 0;
+
+  function showTestimonial(index) {
+    testimonials.forEach((testimonial, i) => {
+      testimonial.classList.toggle('active', i === index);
+    });
+  }
+
+  prevBtn.addEventListener('click', () => {
+    currentIndex = (currentIndex - 1 + testimonials.length) % testimonials.length;
+    showTestimonial(currentIndex);
+  });
+
+  nextBtn.addEventListener('click', () => {
+    currentIndex = (currentIndex + 1) % testimonials.length;
+    showTestimonial(currentIndex);
+  });
+
+  // Initialize
+  showTestimonial(currentIndex);
+</script>
+<!-- CSS -->
+<style>
+  .contact-info {
+    background: linear-gradient(to right, #e6f0ff, #f8f9fa);
+    border-radius: 15px;
+    padding: 40px 30px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    font-family: 'Segoe UI', sans-serif;
+    color: #333;
+    max-width: 900px;
+    margin: 40px auto;
+    line-height: 1.8;
+  }
+
+  .contact-info p {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+  }
+
+  .contact-info a {
+    color: #0d6efd;
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  .contact-info a:hover {
+    text-decoration: underline;
+  }
+
+  .contact-info i {
+    color: #0d6efd;
+    margin-right: 10px;
+  }
+
+  .office-address p {
+    margin-top: 10px;
+    font-weight: 500;
+  }
+
+  @media (max-width: 576px) {
+    .contact-info {
+      padding: 25px 20px;
+      font-size: 1rem;
+    }
+  }
+</style>
+
+<!-- HTML -->
+<div class="contact-info">
+  <p><i class="bi bi-envelope"></i>Email:  
+    <br>
+    <a href="mailto:hr@cybromatechtechnology.com">hr@cybromatechtechnology.com</a><br>
+    <a href="mailto:info@cybromatechtechnology.com">info@cybromatechtechnology.com</a>
+  </p>
+
+  <p><i class="bi bi-telephone"></i>Mobile: 860-000-8244 / 860-000-8241</p>
+
+  <div class="office-address">
+    <p><i class="bi bi-geo-alt"></i>
+      Office Address: Office No-4, Fourth Floor, Tower-1, Marisoft IT Park, Near Marigold Complex, Kalyani Nagar, Pune, MH (India), 411014
+    </p>
+  </div>
+</div>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+
+    <footer class="footer bg-primary text-light pt-5 pb-4">
+  <div class="container">
+    <div class="row gy-4">
+
+      <!-- Quick Links -->
+      <div class="col-md-4">
+        <h5 class="text-uppercase fw-bold mb-3 text-warning">Get to Know Us</h5>
+        <ul class="list-unstyled">
+          <li><a class="text-light text-decoration-none d-block mb-1" href="index.html">Home</a></li>
+          <li><a class="text-light text-decoration-none d-block mb-1" href="about.html">About</a></li>
+          <li><a class="text-light text-decoration-none d-block mb-1" href="services.html">Services</a></li>
+          <li><a class="text-light text-decoration-none d-block mb-1" href="career.html">Career</a></li>
+          <li><a class="text-light text-decoration-none d-block" href="ContactUS.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Services -->
+      <div class="col-md-4">
+        <h5 class="text-uppercase fw-bold mb-3 text-warning">Our Services</h5>
+        <ul class="list-unstyled">
+          <li><a class="text-light text-decoration-none d-block mb-1" href="#">Website & Software Development</a></li>
+          <li><a class="text-light text-decoration-none d-block mb-1" href="#">Mobile App Development</a></li>
+          <li><a class="text-light text-decoration-none d-block mb-1" href="#">AI & Automation Solutions</a></li>
+          <li><a class="text-light text-decoration-none d-block" href="#">Cloud Services & DevOps</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <h5 class="text-uppercase fw-bold mb-3 text-warning">Industries</h5>
+        <ul class="list-unstyled">
+          <li><a class="text-light text-decoration-none d-block mb-1" href="#">Banking & Financial Services</a></li>
+          <li><a class="text-light text-decoration-none d-block mb-1" href="#">Health Care</a></li>
+          <li><a class="text-light text-decoration-none d-block mb-1" href="#">Software & Hi-Tech</a></li>
+          <li><a class="text-light text-decoration-none d-block" href="#">Telecom & Media</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-4">
+        <h5 class="text-uppercase fw-bold mb-3 text-warning"></h5>
+        <ul class="list-unstyled">
+          <li><a class="text-light text-decoration-none d-block mb-1" href="#">Consulting</a></li>
+          <li><a class="text-light text-decoration-none d-block mb-1" href="#">Application Development & Management</a></li>
+          <li><a class="text-light text-decoration-none d-block mb-1" href="#">Enterprise IT Security</a></li>
+          <li><a class="text-light text-decoration-none d-block mb-1" href="#">Data & Analytics</a></li>
+          <li><a class="text-light text-decoration-none d-block" href="#">Open Source Hub</a></li>
+        </ul>
+      </div>
+
+      <!-- Social Media -->
+      <div class="col-md-4 text-md-end text-center">
+        <h5 class="text-uppercase fw-bold mb-3 text-warning">Follow Us</h5>
+        <div class="d-flex justify-content-md-end justify-content-center gap-3">
+          <a href="https://www.instagram.com/cybromatechtechnology/?igsh=MTFpc3kycmNleWJ2MA%3D%3D#" target="_blank" aria-label="Instagram">
+            <i class="bi bi-instagram fs-4 text-danger"></i>
+          </a>
+          <a href="https://www.facebook.com/profile.php?id=61564191154132&sk=about" target="_blank" aria-label="Facebook">
+            <i class="bi bi-facebook fs-4 text-info"></i>
+          </a>
+          <a href="https://www.linkedin.com/company/cybromatech-technology-pune/" target="_blank" aria-label="LinkedIn">
+            <i class="bi bi-linkedin fs-4 text-light"></i>
+          </a>
+          
+        </div>
+      </div>
+
+    </div>
+
+    <hr class="bg-light mt-4">
+    <div class="text-center pt-2">
+      <p class="mb-0 small">&copy; 2024 <strong>Cybromatech Technology Pvt Ltd.</strong> All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Scroll to Top Button -->
+<button class="scroll-to-top" id="scrollToTopBtn">↑</button>
+
+<script>
+    // Get the button
+    let scrollToTopBtn = document.getElementById("scrollToTopBtn");
+
+    // When the user scrolls down 20px from the top of the document, show the button
+    window.onscroll = function() {
+        if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+            scrollToTopBtn.style.display = "block";
+        } else {
+            scrollToTopBtn.style.display = "none";
+        }
+    };
+
+    // When the user clicks on the button, scroll to the top of the document
+    scrollToTopBtn.addEventListener("click", function() {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    });
+</script>
+    <script src="https://cdn.botpress.cloud/webchat/v3.2/inject.js" defer></script>
+  <script src="https://files.bpcontent.cloud/2025/07/16/11/20250716111425-92TIN3JE.js" defer></script>
+
+</body>
+
+</html>
+
+

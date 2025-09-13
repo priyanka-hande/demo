@@ -1,0 +1,663 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Careers — Cybromatech</title>
+   <link href="Images/icon.png" rel="icon">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <section class="position-relative text-white" style="min-height: 300px; background: url('Images/contact01.jpg') center/cover no-repeat;">
+    <!-- Overlay for better readability -->
+    <div class="position-absolute top-0 start-0 w-100 h-100" style="background: rgba(0, 0, 0, 0.5);"></div>
+
+    <!-- Search Containerassontainer position-absolute start-50 bottom-0 translate-middle-x p-4 w-100" style="max-width: 600px;">
+        <form class="search-form d-flex shadow-lg rounded-pill overflow-hidden" action="career-hiring.html" method="get">
+            <input type="text" name="q" class="form-control form-control-lg border-0 px-4"
+                placeholder="Search by role or keyword..." required>
+            <button type="submit" class="btn btn-primary px-4 search-glow">Search</button>
+        </form>
+    </div>
+</section>
+
+<style>
+    /* Flex container for contact info and map */
+    .contact-map-section {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            padding: 20px;
+            margin: 20px 0;
+            background-color: #f1f1f1;
+        }
+
+        /* Contact info style */
+        .contact-info {
+            max-width: 500px;
+            margin-right: 20px;
+        }
+
+        .contact-info a {
+            color: #007bff;
+            text-decoration: none;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        .office-address {
+            margin-top: 20px;
+            font-size: 14px;
+        }
+
+        /* Map container style */
+        #wrapper-9cd199b9cc5410cd3b1ad21cab2e54d3 {
+            flex: 1;
+            max-width: 800px;
+            height: 700px;
+        }
+
+        #map-9cd199b9cc5410cd3b1ad21cab2e54d3 {
+            width: 100%;
+            height: 0;
+            padding-bottom: 75%; /* Maintain the aspect ratio */
+            position: relative;
+        }
+
+
+    .footer {
+            background-color: #222; /* Dark background */
+            color: #fff; /* Light text for contrast */
+            text-align: center;
+            padding: 20px 10px;
+        }
+
+        .footer p {
+            margin: 0;
+            font-size: 0.9rem;
+        }
+
+        .social-icons {
+            margin-top: 10px;
+        }
+
+        .social-icons a {
+            margin: 0 10px;
+            display: inline-block;
+            transition: transform 0.3s ease, opacity 0.3s ease;
+        }
+
+        .social-icons img {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .social-icons a:hover img {
+            transform: scale(1.2);
+            box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .social-icons a:focus {
+            outline: none;
+            transform: scale(1.2);
+        }
+
+        @media (max-width: 768px) {
+            .social-icons img {
+                width: 25px;
+                height: 25px;
+            }
+        }
+
+    /* Scroll to Top button style */
+    .scroll-to-top {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        display: none; /* Hidden by default */
+        background-color: #333;
+        color: #fff;
+        border: none;
+        padding: 10px 15px;
+        cursor: pointer;
+        border-radius: 5px;
+    }
+
+    .scroll-to-top:hover {
+        background-color: #555;
+    }
+
+    /* Social media icon responsiveness */
+    .social-icons img {
+        width: 30px;
+        height: 30px;
+        transition: transform 0.3s;
+    }
+
+    .social-icons img:hover {
+        transform: scale(1.1);
+    }
+</style>
+
+  <style>
+    :root{--accent:#0d6efd}
+    body{background:#f8f9fa;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial}
+    .hero{background:linear-gradient(90deg, rgba(13,110,253,0.08), rgba(13,110,253,0.02));padding:36px 0}
+    .search-panel{background:#fff;border-radius:12px;box-shadow:0 6px 18px rgba(15,23,42,0.06);padding:18px}
+    .job-item{cursor:pointer}
+    .count-badge{background:#e9f2ff;color:var(--accent);padding:6px 10px;border-radius:999px;font-weight:600}
+    .location-list button{border:none;background:transparent}
+    .resume-drop{border:2px dashed #dee2e6;border-radius:8px;padding:18px;text-align:center}
+    .no-results{padding:30px;text-align:center;color:#6c757d}
+    footer{padding:28px 0;color:#6c757d}
+  </style>
+</head>
+<body>
+    <!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#top">
+      <img src="Images/icon.png" alt="Logo" height="40">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="career.html">Career</a></li>
+        <li class="nav-item"><a class="nav-link" href="ContactUS.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Career & News Section -->
+<section class="career-news-section py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+            <h1 class="fw-bold text-primary">Careers at Cybromatech</h1>
+            <p class="text-muted fs-5">Find the right role and apply — freshers and experienced both welcome</p>
+        </div>
+
+        <div class="accordion shadow-sm rounded" id="accordionExample">
+            <!-- Accordion Item -->
+            <div class="accordion-item border-0 mb-3 rounded-3 overflow-hidden">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseOne">
+                        Software Test Engineer [Manual Testing]
+                    </button>
+                </h2>
+                <div id="collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <strong>Software Test Engineer [Manual Testing]</strong>
+                        <p><b>Detailed Job Description:</b> Good knowledge of Software Testing: Manual Testing, Test Cases, report generation, QA & QC Certificates.</p>
+                        <p><b>Experience:</b> Freshers can apply.</p>
+                        <p><b>Qualifications:</b> BE-Computer/ E & TC & Electronic, MCA, MSC, BSC, MCM, BCA, DIPLOMA</p>
+                        <p><b>Salary:</b> As per company Norms.</p>
+                        <p><b>Email:</b> <a href="mailto:hr@cybromatechtechnology.com">hr@cybromatechtechnology.com</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Repeat for Other Jobs -->
+            <div class="accordion-item border-0 mb-3 rounded-3 overflow-hidden">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseTwo">
+                        JAVA Developer
+                    </button>
+                </h2>
+                <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <strong>JAVA Developer</strong>
+                        <p><b>Detailed Job Description:</b> Basic knowledge of: HTML, CSS, JavaScript.</p>
+                        <p><b>Experience:</b> Freshers can apply.</p>
+                        <p><b>Qualifications:</b> BE-Computer/ E & TC & Electronic, MCA, MSC, BSC, MCM, BCA, DIPLOMA</p>
+                        <p><b>Salary:</b> As per company Norms.</p>
+                        <p><b>Email:</b> <a href="mailto:hr@cybromatechtechnology.com">hr@cybromatechtechnology.com</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DATA Analyst -->
+            <div class="accordion-item border-0 mb-3 rounded-3 overflow-hidden">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseThree">
+                        Jr. DATA Analyst
+                    </button>
+                </h2>
+                <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <strong>DATA Analyst</strong>
+                        <p><b>Detailed Job Description:</b> Basic knowledge of: Programming Languages, Tableau, Power BI, MySQL, PostgreSQL, MongoDB.</p>
+                        <p><b>Experience:</b> Freshers can apply.</p>
+                        <p><b>Qualifications:</b> BE-Computer/ E & TC & Electronic, MCA, MSC, BSC, MCM, BCA, DIPLOMA</p>
+                        <p><b>Salary:</b> As per company Norms.</p>
+                        <p><b>Email:</b> <a href="mailto:hr@cybromatechtechnology.com">hr@cybromatechtechnology.com</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fullstack Developer -->
+            <div class="accordion-item border-0 mb-3 rounded-3 overflow-hidden">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseFour">
+                        Fullstack Developer
+                    </button>
+                </h2>
+                <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <strong>Fullstack Developer</strong>
+                        <p><b>Detailed Job Description:</b> Good knowledge of Software Development: Java, .Net, HTML, CSS, Javascript, Nodejs, MySQL, PostgreSQL, MongoDB.</p>
+                        <p><b>Experience:</b> Freshers can apply.</p>
+                        <p><b>Qualifications:</b> BE-Computer/ E & TC & Electronic, MCA, MSC, BSC, MCM, BCA, DIPLOMA</p>
+                        <p><b>Salary:</b> As per company Norms.</p>
+                        <p><b>Email:</b> <a href="mailto:hr@cybromatechtechnology.com">hr@cybromatechtechnology.com</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Paid Internship -->
+            <div class="accordion-item border-0 mb-3 rounded-3 overflow-hidden">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseFive">
+                        Paid Internship
+                    </button>
+                </h2>
+                <div id="collapseFive" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                    <div class="accordion-body">
+                        <strong>Unpaid/Paid Internship</strong>
+                        <p><b>Duration:</b> 3-6 months</p>
+                        <p><b>Stipend:</b> ₹10,000 - ₹15,000/month</p>
+                        <p><b>Job Role:</b> Work on live projects, training, and skill-building sessions.</p>
+                        <p><b>Qualifications:</b> BE-Computer/ E & TC & Electronic, MCA, BCA, DIPLOMA</p>
+                        <p><b>Email:</b> <a href="mailto:hr@cybromatechtechnology.com">hr@cybromatechtechnology.com</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Sidebar -->
+      <div class="col-lg-4">
+  <div class="card mb-3 w-100 text-center shadow-lg border-0">
+    <div class="card-body">
+      <div class="resume-drop p-4 rounded-3 border border-dashed" id="resumeDrop" style="min-height: 200px; display: flex; flex-direction: column; justify-content: center; align-items: center;">
+        <p class="mb-2 fw-semibold fs-5">Drag & drop your resume</p>
+        <p class="mb-2">or</p>
+        <label class="btn btn-primary btn-lg rounded-pill px-4">
+          Browse
+          <input id="resumeInput" type="file" accept="application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" hidden>
+        </label>
+        <p class="small text-muted mt-3 mb-0">Supported: PDF, DOC, DOCX</p>
+      </div>
+      <div id="resumeToast" class="mt-3" style="display:none"></div>
+    </div>
+  </div>
+</div>
+
+<style>
+/* Dashed border for drop area */
+.border-dashed {
+  border-style: dashed !important;
+  border-color: #007bff !important;
+  transition: all 0.3s ease;
+}
+
+.resume-drop:hover {
+  background-color: rgba(0, 123, 255, 0.05);
+  transform: scale(1.02);
+}
+
+.resume-drop p {
+  margin: 0;
+}
+</style>
+
+</section>
+
+<style>
+.career-news-section .accordion-button {
+    background-color: #f8f9fa;
+    color: hsl(0, 0%, 3%);
+    font-size: 1.05rem;
+    transition: all 0.3s ease;
+}
+.career-news-section .accordion-button:hover {
+    background-color: #e9f1ff;
+}
+.career-news-section .accordion-button:not(.collapsed) {
+    background-color: #0d6efd;
+    color: white;
+    box-shadow: none;
+}
+.career-news-section .accordion-body {
+    background-color: #ffffff;
+    font-size: 0.95rem;
+    color: #333;
+}
+</style>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Resume Drop highlight effect
+const resumeDrop = document.getElementById('resumeDrop');
+resumeDrop.addEventListener('dragover', e => {
+    e.preventDefault();
+    resumeDrop.classList.add('border-primary', 'bg-light');
+});
+resumeDrop.addEventListener('dragleave', () => {
+    resumeDrop.classList.remove('border-primary', 'bg-light');
+});
+resumeDrop.addEventListener('drop', e => {
+    e.preventDefault();
+    resumeDrop.classList.remove('border-primary', 'bg-light');
+    alert('Resume file received!');
+});
+</script>
+
+    
+    <div class="contact-map-section">
+        <!-- Contact Info -->
+        <div class="contact-info">
+            <p>Email: 
+                <a href="mailto:hr@cybromatechtechnology.com">
+                    hr@cybromatechtechnology.com
+                </a>
+                <br>
+                <a href="mailto:info@cybromatechtechnology.com">
+                    info@cybromatechtechnology.com
+                    
+                </a>
+            </p>
+            <p>Mobile: 860-000-8244 / 860-000-8241</p>
+                    
+            <div class="office-address">
+                <p>Office Address:Office No-4, Fourth Floor, Tower-1, Marisoft IT Park, Near Marigold Complex, Kalyani Nagar, Pune, MH (India), 411014</p>
+            </div>
+        </div>
+
+        <footer class="footer bg-primary text-light pt-5 pb-4">
+  <div class="container">
+    <div class="row gy-4">
+
+      <!-- Quick Links -->
+      <div class="col-md-4">
+        <h5 class="text-uppercase fw-bold mb-3 text-warning">Get to Know Us</h5>
+        <ul class="list-unstyled">
+          <li><a class="text-light text-decoration-none d-block mb-1" href="index.html">Home</a></li>
+          <li><a class="text-light text-decoration-none d-block mb-1" href="about.html">About</a></li>
+          <li><a class="text-light text-decoration-none d-block mb-1" href="services.html">Services</a></li>
+          <li><a class="text-light text-decoration-none d-block mb-1" href="career.html">Career</a></li>
+          <li><a class="text-light text-decoration-none d-block" href="ContactUS.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Services -->
+      <div class="col-md-4">
+        <h5 class="text-uppercase fw-bold mb-3 text-warning">Our Services</h5>
+        <ul class="list-unstyled">
+          <li><a class="text-light text-decoration-none d-block mb-1" href="#">Website & Software Development</a></li>
+          <li><a class="text-light text-decoration-none d-block mb-1" href="#">Mobile App Development</a></li>
+          <li><a class="text-light text-decoration-none d-block mb-1" href="#">AI & Automation Solutions</a></li>
+          <li><a class="text-light text-decoration-none d-block" href="#">Cloud Services & DevOps</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <h5 class="text-uppercase fw-bold mb-3 text-warning">Industries</h5>
+        <ul class="list-unstyled">
+          <li><a class="text-light text-decoration-none d-block mb-1" href="#">Banking & Financial Services</a></li>
+          <li><a class="text-light text-decoration-none d-block mb-1" href="#">Health Care</a></li>
+          <li><a class="text-light text-decoration-none d-block mb-1" href="#">Software & Hi-Tech</a></li>
+          <li><a class="text-light text-decoration-none d-block" href="#">Telecom & Media</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-4">
+        <h5 class="text-uppercase fw-bold mb-3 text-warning"></h5>
+        <ul class="list-unstyled">
+          <li><a class="text-light text-decoration-none d-block mb-1" href="#">Consulting</a></li>
+          <li><a class="text-light text-decoration-none d-block mb-1" href="#">Application Development & Management</a></li>
+          <li><a class="text-light text-decoration-none d-block mb-1" href="#">Enterprise IT Security</a></li>
+          <li><a class="text-light text-decoration-none d-block mb-1" href="#">Data & Analytics</a></li>
+          <li><a class="text-light text-decoration-none d-block" href="#">Open Source Hub</a></li>
+        </ul>
+      </div>
+
+      <!-- Social Media -->
+      <div class="col-md-4 text-md-end text-center">
+        <h5 class="text-uppercase fw-bold mb-3 text-warning">Follow Us</h5>
+        <div class="d-flex justify-content-md-end justify-content-center gap-3">
+          <a href="https://www.instagram.com/cybromatechtechnology/?igsh=MTFpc3kycmNleWJ2MA%3D%3D#" target="_blank" aria-label="Instagram">
+            <i class="bi bi-instagram fs-4 text-danger"></i>
+          </a>
+          <a href="https://www.facebook.com/profile.php?id=61564191154132&sk=about" target="_blank" aria-label="Facebook">
+            <i class="bi bi-facebook fs-4 text-info"></i>
+          </a>
+          <a href="https://www.linkedin.com/company/cybromatech-technology-pune/" target="_blank" aria-label="LinkedIn">
+            <i class="bi bi-linkedin fs-4 text-light"></i>
+          </a>
+          
+        </div>
+      </div>
+
+    </div>
+
+    <hr class="bg-light mt-4">
+    <div class="text-center pt-2">
+      <p class="mb-0 small">&copy; 2024 <strong>Cybromatech Technology Pvt Ltd.</strong> All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTopBtn">↑</button>
+
+    <script>
+        // Get the button
+        let scrollToTopBtn = document.getElementById("scrollToTopBtn");
+
+        // When the user scrolls down 20px from the top of the document, show the button
+        window.onscroll = function() {
+            if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+                scrollToTopBtn.style.display = "block";
+            } else {
+                scrollToTopBtn.style.display = "none";
+            }
+        };
+
+        // When the user clicks on the button, scroll to the top of the document
+        scrollToTopBtn.addEventListener("click", function() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    </script>
+
+   <script src="https://cdn.botpress.cloud/webchat/v3.2/inject.js" defer></script>
+  <script src="https://files.bpcontent.cloud/2025/07/16/11/20250716111425-92TIN3JE.js" defer></script>
+
+  </main>
+
+  <script>
+    // Sample data — replace this with an API call to your backend for live data
+    const jobs = [
+      {id:1,title:'Software Test Engineer [Manual Testing]',location:'Pune, Maharashtra, India',minExp:0,maxExp:2,desc:'Good knowledge of Software Testing: Manual Testing, Test Cases, report generation, QA & QC Certificates.',email:'hr@cybromatechtechnology.com'},
+      {id:2,title:'JAVA Developer',location:'Pune, Maharashtra, India',minExp:0,maxExp:2,desc:'Basic knowledge of: HTML, CSS, JavaScript.',email:'hr@cybromatechtechnology.com'},
+      {id:3,title:'Jr. DATA Analyst',location:'Hyderabad, Telangana, India',minExp:0,maxExp:1,desc:'Basic knowledge of: Programming Languages, Tableau, Power BI, MySQL, PostgreSQL, MongoDB.',email:'hr@cybromatechtechnology.com'},
+      {id:4,title:'Fullstack Developer',location:'Bengaluru, Karnataka, India',minExp:0,maxExp:3,desc:'Good knowledge of Software Development: Java, .Net, HTML, CSS, Javascript, Nodejs, MySQL, PostgreSQL, MongoDB.',email:'hr@cybromatechtechnology.com'},
+      {id:5,title:'Python Developer',location:'Hyderabad, Telangana, India',minExp:1,maxExp:4,desc:'Backend development with Python, Django/Flask, REST APIs, SQL.',email:'hr@cybromatechtechnology.com'},
+      {id:6,title:'QA Test Automation Engineer',location:'Bengaluru, Karnataka, India',minExp:2,maxExp:5,desc:'Experience writing automation scripts with Selenium, Cypress or similar.',email:'hr@cybromatechtechnology.com'},
+    ];
+
+    // Utilities
+    const $ = id => document.getElementById(id);
+    const uniqueLocations = () => {
+      const map = new Map();
+      jobs.forEach(j=>map.set(j.location,(map.get(j.location)||0)+1));
+      return Array.from(map.entries()).map(([location,count])=>({location,count}));
+    }
+
+    function renderLocationFilters(){
+      const locs = uniqueLocations();
+      const select = $('locationFilter');
+      locs.forEach(l=>{
+        const opt = document.createElement('option'); opt.value = l.location; opt.textContent = `${l.location} [${l.count}]`; select.appendChild(opt);
+      });
+
+      const container = $('locations');
+      container.innerHTML = '';
+      locs.forEach(l=>{
+        const btn = document.createElement('button'); btn.className='d-flex align-items-center w-100 py-1';
+        btn.innerHTML = `<div class="me-auto text-start"><small class="fw-semibold">${l.location}</small><br><small class="text-muted">${l.count} openings</small></div><div class="text-end"><small class="text-primary">Show</small></div>`;
+        btn.onclick = ()=>{ $('locationFilter').value = l.location; doSearch(); window.scrollTo({top:200,behavior:'smooth'}) };
+        container.appendChild(btn);
+      });
+    }
+
+    function renderPopularRoles(){
+      const ul = $('popularRoles'); ul.innerHTML='';
+      const freq = {};
+      jobs.forEach(j=>{ const key = j.title.split(' ')[0]; freq[key]= (freq[key]||0)+1 });
+      const sorted = Object.keys(freq).slice(0,6);
+      sorted.forEach(k=>{ const li = document.createElement('li'); li.textContent = k; ul.appendChild(li) });
+    }
+
+    function applyFilters(list, {query,minExp,maxExp,location}){
+      return list.filter(j=>{
+        const q = query.trim().toLowerCase();
+        if(q){
+          const inTitle = j.title.toLowerCase().includes(q);
+          const inDesc = j.desc.toLowerCase().includes(q);
+          if(!(inTitle||inDesc)) return false;
+        }
+        if(location && location!=='any' && j.location!==location) return false;
+        if(minExp!==null && j.maxExp < minExp) return false;
+        if(maxExp!==null && j.minExp > maxExp) return false;
+        return true;
+      })
+    }
+
+    function renderResults(list){
+      const area = $('resultsArea');
+      if(!list.length){ area.innerHTML = `<div class="no-results"><h5>No openings found</h5><p>Try adjusting your search or upload your resume and we'll match you.</p></div>`; $('resultCount').textContent=0; $('totalCount').textContent='0 openings'; return; }
+
+      $('resultCount').textContent = list.length;
+      $('totalCount').textContent = `${jobs.length} openings`;
+      area.innerHTML = '';
+
+      // accordion
+      const acc = document.createElement('div'); acc.className='accordion'; acc.id='jobsAccordion';
+      list.forEach((j,i)=>{
+        const item = document.createElement('div'); item.className='accordion-item';
+        item.innerHTML = `
+          <h2 class="accordion-header" id="heading${j.id}">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse${j.id}" aria-expanded="false" aria-controls="collapse${j.id}">
+              ${j.title} <small class="text-muted ms-3">— ${j.location}</small>
+            </button>
+          </h2>
+          <div id="collapse${j.id}" class="accordion-collapse collapse" aria-labelledby="heading${j.id}" data-bs-parent="#jobsAccordion">
+            <div class="accordion-body">
+              <strong>${j.title}</strong>
+              <p><b>Detailed Job Description:</b></p>
+              <p>${j.desc}</p>
+              <p><b>Experience:</b> ${j.minExp} - ${j.maxExp} years</p>
+              <p><b>Qualifications:</b> BE-Computer/ E & TC & Electronic, MCA, MSC, BSC, MCM, BCA, DIPLOMA</p>
+              <p><b>Salary:</b> As per company Norms.</p>
+              <p><b>Email:</b> <a href="mailto:${j.email}?subject=Application for ${encodeURIComponent(j.title)}">${j.email}</a></p>
+              <div class="mt-2">
+                <a class="btn btn-sm btn-outline-primary me-2" href="mailto:${j.email}?subject=Application for ${encodeURIComponent(j.title)}">Apply by Email</a>
+                <button class="btn btn-sm btn-primary" onclick="quickApply(${j.id})">Quick Apply</button>
+              </div>
+            </div>
+          </div>
+
+          
+        `;
+        acc.appendChild(item);
+      })
+
+      area.appendChild(acc);
+    }
+
+    function doSearch(){
+      const q = $('searchInput').value || '';
+      const min = $('minExp').value === '' ? null : Number($('minExp').value);
+      const max = $('maxExp').value === '' ? null : Number($('maxExp').value);
+      const loc = $('locationFilter').value;
+      const filtered = applyFilters(jobs,{query:q,minExp:min,maxExp:max,location:loc});
+      renderResults(filtered);
+    }
+
+    function quickApply(id){
+      const job = jobs.find(j=>j.id===id);
+      if(!job) return alert('Job not found');
+      // Simulated quick apply: open mail client with prefilled subject/body
+      const body = encodeURIComponent(`Hi\n\nI am interested in the ${job.title} role at Cybromatech. Please find my resume attached.\n\nRegards,`);
+      window.location.href = `mailto:${job.email}?subject=${encodeURIComponent('Application for '+job.title)}&body=${body}`;
+    }
+
+    // Instant filter inside results
+    function instantFilter(){
+      const term = $('instantSearch').value.trim().toLowerCase();
+      const acc = document.querySelectorAll('#jobsAccordion .accordion-item');
+      acc.forEach(node=>{
+        const txt = node.textContent.toLowerCase();
+        node.style.display = txt.includes(term) ? '' : 'none';
+      })
+    }
+
+    // Resume upload handling (client-side demo)
+    function bindResume(){
+      const input = $('resumeInput');
+      const drop = $('resumeDrop');
+      input.addEventListener('change', e=>{
+        const f = e.target.files[0]; if(!f) return;
+        $('resumeToast').style.display='block'; $('resumeToast').innerHTML = `<div class="alert alert-success">Resume "+f.name+" uploaded — we'll review and contact you.</div>`;
+      })
+      drop.addEventListener('dragover', e=>{ e.preventDefault(); drop.classList.add('border-primary') });
+      drop.addEventListener('dragleave', e=>{ drop.classList.remove('border-primary') });
+      drop.addEventListener('drop', e=>{
+        e.preventDefault(); drop.classList.remove('border-primary'); const f = e.dataTransfer.files[0]; if(!f) return;
+        $('resumeToast').style.display='block'; $('resumeToast').innerHTML = `<div class="alert alert-success">Resume ${f.name} uploaded — we'll review and contact you.</div>`;
+      })
+    }
+
+    // Initialization
+    document.addEventListener('DOMContentLoaded', ()=>{
+      renderLocationFilters(); renderPopularRoles(); renderResults(jobs);
+      bindResume();
+      $('searchBtn').addEventListener('click', doSearch);
+      $('clearBtn').addEventListener('click', ()=>{ $('searchInput').value=''; $('minExp').value=''; $('maxExp').value=''; $('locationFilter').value='any'; doSearch(); });
+      $('instantSearch').addEventListener('input', instantFilter);
+      // enter key triggers search
+      ['searchInput','minExp','maxExp'].forEach(id=>{ $(id).addEventListener('keydown', e=>{ if(e.key==='Enter') doSearch() }) });
+    });
+
+    // Note: For "full-stack" integration, replace jobs array with a fetch to your backend API:
+    // fetch('/api/jobs').then(r=>r.json()).then(data=>{ jobs = data; render... })
+  </script>
+
+  c
+</body>
+</html>
+<script src="https://cdn.botpress.cloud/webchat/v3.2/inject.js" defer></script>
+  <script src="https://files.bpcontent.cloud/2025/07/16/11/20250716111425-92TIN3JE.js" defer></script>
+

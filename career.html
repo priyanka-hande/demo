@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cybromatech Technology Pvt Ltd</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Favicon -->
+ <link href="Images/icon.png" rel="icon">
+ <!-- Bootstrap CSS -->
+ <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+ <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+ <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+
+ <!-- Animate CSS -->
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+ 
+ <!-- Icon Font Stylesheet -->
+ <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+ <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+ 
+ <!-- Libraries Stylesheet -->
+ <link href="lib/animate/animate.min.css" rel="stylesheet">
+ <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+ 
+ <!-- Customized Bootstrap Stylesheet -->
+ <link href="css/bootstrap.min.css" rel="stylesheet">
+ 
+    <link rel="stylesheet" href="styles.css">
+    <style>
+
+        
+        .navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 999;
+  background: rgba(0, 0, 0, 0.3); /* Transparent black */
+  backdrop-filter: blur(5px); /* Optional: adds blur */
+}
+
+/* Fullscreen Video */
+.hero-video-section {
+  height: 100vh;
+  overflow: hidden;
+}
+
+.bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+/* Dark overlay */
+.video-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.4); /* semi-transparent dark overlay */
+}
+
+/* Text Shadow */
+.text-shadow {
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.8);
+}
+
+/* Search Glow */
+.search-glow {
+  box-shadow: 0 0 10px #007bff;
+}
+
+
+
+
+    .benefits-header p {
+        font-size: 1rem;
+        color: #555;
+        margin-top: 10px;
+    }
+
+    .benefits-row {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .benefit-card {
+        background-color: #fff;
+        border: 1px solid #e0e0e0;
+        border-radius: 8px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        padding: 20px;
+        flex: 1 1 calc(33.333% - 20px);
+        max-width: 300px;
+    }
+
+    .benefit-card img {
+        width: 50px;
+        height: 50px;
+        margin-bottom: 15px;
+    }
+
+    .benefit-card h3 {
+        font-size: 1.2rem;
+        color: #003366;
+        margin-bottom: 10px;
+    }
+
+    .benefit-card p {
+        font-size: 0.95rem;
+        color: #555;
+    }
+
+    @media (max-width: 768px) {
+        .benefit-card {
+            flex: 1 1 100%;
+        }
+    }
+/* General container styling */
+#life-at-cybromatech,
+.future-section {
+  background-color: #001f3f;
+  color: white;
+}
+
+/* Headings */
+#life-at-cybromatech h2,
+.future-section h2,
+#life-at-cybromatech h3 {
+  color: #ffffff;
+}
+
+/* Paragraphs */
+#life-at-cybromatech p,
+.future-section p {
+  color: #d1d1d1;
+}
+
+/* Image styling */
+#life-at-cybromatech img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Carousel text */
+#cultureQuotes .blockquote p {
+  color: #ffffff;
+}
+
+#cultureQuotes .blockquote-footer {
+  color: #ccc;
+}
+
+/* Carousel control icons */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: #ffffff;
+  border-radius: 50%;
+  padding: 10px;
+}
+
+/* Future section background */
+.future-section {
+  background-color: #001a35;
+}
+
+/* AOS Animation override if needed */
+[data-aos] {
+  transition-property: transform, opacity !important;
+}
+
+/* Responsive spacing */
+@media (max-width: 767px) {
+  #life-at-cybromatech .row {
+    flex-direction: column !important;
+    text-align: center;
+  }
+
+  #life-at-cybromatech .col-md-6 {
+    margin-bottom: 30px;
+  }
+
+  #life-at-cybromatech h3 {
+    margin-top: 20px;
+  }
+}
+
+
+    /* Flex container for contact info and map */
+    .contact-map-section {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            padding: 20px;
+            margin: 20px 0;
+            background-color: #f1f1f1;
+        }
+
+        /* Contact info style */
+        .contact-info {
+            max-width: 500px;
+            margin-right: 20px;
+        }
+
+        .contact-info a {
+            color: #007bff;
+            text-decoration: none;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        .office-address {
+            margin-top: 20px;
+            font-size: 14px;
+        }
+
+        /* Map container style */
+        #wrapper-9cd199b9cc5410cd3b1ad21cab2e54d3 {
+            flex: 1;
+            max-width: 800px;
+            height: 700px;
+        }
+
+        #map-9cd199b9cc5410cd3b1ad21cab2e54d3 {
+            width: 100%;
+            height: 0;
+            padding-bottom: 75%; /* Maintain the aspect ratio */
+            position: relative;
+        }
+
+
+    
+</style>
+
+</head>
+<body>
+     <!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#top">
+      <img src="Images/icon.png" alt="Logo" height="40">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="career.html">Career</a></li>
+        <li class="nav-item"><a class="nav-link" href="ContactUS.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section with Background Video and Search -->
+
+
+<section class="position-relative hero-video-section" style='padding-top: 80px;'>
+  <video autoplay muted loop playsinline class="bg-video">
+    <source src="Videos/Black and White Modern Quote Motivation Success Video (1).mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+  <div class="video-overlay d-flex align-items-end justify-content-start text-start" style="height: 100vh;">
+  <div class="content-box text-white px-3 pb-5 ps-5">
+    <h1 class="display-4 fw-bold text-shadow">Join Our Team</h1>
+    
+  </div>
+</div>
+
+
+  <!-- Bottom-left Search Box -->
+  <!-- Search Containera -->
+    <div class="search-box-container position-absolute start-50 bottom-0 translate-middle-x p-4 w-100" style="max-width: 600px;">
+        <form class="search-form d-flex shadow-lg rounded-pill overflow-hidden" action="career-hiring.html" method="get">
+            <input type="text" name="q" class="form-control form-control-lg border-0 px-4"
+                placeholder="Search by role or keyword..." required>
+            <button type="submit" class="btn btn-primary px-4 search-glow">Search</button>
+        </form>
+    </div>
+</section>
+
+<!-- Life at Cybromatech Section -->
+<section class="py-5" id="life-at-cybromatech" style="background-color: #001f3f;">
+  <div class="container">
+    <h2 class="fw-bold text-white text-center mb-3 display-5" data-aos="fade-down">Life at Cybromatech</h2>
+    <p class="text-light text-center fs-5 mb-5" data-aos="fade-up" data-aos-delay="100">
+      Experience our collaborative, creative, and empowering work environment
+    </p>
+
+    <!-- Row 1 -->
+    <div class="row align-items-center mb-5" data-aos="fade-right" data-aos-delay="200">
+      <div class="col-md-6">
+        <h3 class="fw-semibold text-white">Culture at Cybromatech</h3>
+        <p class="text-light">A culture of innovation, collaboration, and excellence—where every team member grows, creates impact, and succeeds together.</p>
+      </div>
+      <div class="col-md-6 text-center" data-aos="zoom-in" data-aos-delay="300">
+        <img src="Images/WhatsApp Image 2024-11-22 at 3.30.48 PM.jpeg" alt="Brainstorming" class="img-fluid rounded shadow">
+      </div>
+    </div>
+
+    <!-- Row 2 -->
+<div class="row align-items-center flex-md-row-reverse mb-5" data-aos="fade-left" data-aos-delay="200">
+  <div class="col-md-6">
+    <h3 class="fw-semibold text-white">Benefits for You</h3>
+    <p class="text-light">
+      Enjoy comprehensive benefits framework that support your journey with wellness initiatives,
+      career development programs with work-life harmony at the core.
+    </p>
+    <a href="benefit.html" target="_blank" class="btn btn-outline-light mt-3" id="learn-more-btn">Learn More</a>
+
+
+  </div>
+  <div class="col-md-6 text-center" data-aos="zoom-in" data-aos-delay="300">
+    <img src="Images/benefits.webp" alt="Team Collaboration" class="img-fluid rounded shadow">
+  </div>
+</div>
+<style>
+  .benefits-container {
+    background-color: #002b5c;
+    color: white;
+    padding: 3rem 1rem;
+    border-radius: 12px;
+    margin-top: 2rem;
+  }
+
+  .benefits-header h2 {
+    font-size: 2rem;
+    font-weight: bold;
+  }
+
+  .benefits-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+
+  .benefit-card {
+    background-color: #003366;
+    padding: 1.5rem;
+    border-radius: 10px;
+    max-width: 300px;
+    flex: 1;
+    text-align: center;
+  }
+
+  .benefit-card img {
+    width: 64px;
+    margin-bottom: 1rem;
+  }
+
+  .benefit-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+  }
+  .contact-info {
+    background: linear-gradient(to right, #e6f0ff, #f8f9fa);
+    border-radius: 15px;
+    padding: 40px 30px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    font-family: 'Segoe UI', sans-serif;
+    color: #333;
+    max-width: 900px;
+    margin: 40px auto;
+    line-height: 1.8;
+  }
+
+  .contact-info p {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+  }
+
+  .contact-info a {
+    color: #0d6efd;
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  .contact-info a:hover {
+    text-decoration: underline;
+  }
+
+  .contact-info i {
+    color: #0d6efd;
+    margin-right: 10px;
+  }
+
+  .office-address p {
+    margin-top: 10px;
+    font-weight: 500;
+  }
+
+  @media (max-width: 576px) {
+    .contact-info {
+      padding: 25px 20px;
+      font-size: 1rem;
+    }
+  }
+</style>
+<script>
+  document.getElementById('learn-more-btn').addEventListener('click', function () {
+    const section = document.getElementById('benefits-section');
+    section.classList.toggle('d-none');
+    section.scrollIntoView({ behavior: 'smooth' });
+  });
+</script>
+
+
+    <!-- Row 3 -->
+    <div class="row align-items-center mb-5" data-aos="fade-right" data-aos-delay="200">
+      <div class="col-md-6">
+        <h3 class="fw-semibold text-white">Diversity & Inclusion</h3>
+        <p class="text-light">Our diversity is our strength, and our inclusion is our unity—where every person is valued, respected, and empowered to thrive.</p>
+      </div>
+      <div class="col-md-6 text-center" data-aos="zoom-in" data-aos-delay="300">
+        <img src="Images/Careers _  Technol_files/1.webp" alt="Fun Fridays" class="img-fluid rounded shadow">
+      </div>
+    </div>
+
+    <!-- Quote Carousel -->
+    <div id="cultureQuotes" class="carousel slide mt-5" data-bs-ride="carousel" data-aos="fade-up" data-aos-delay="400">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <blockquote class="blockquote text-center">
+            <p class="mb-0 fs-5 text-white">"Cybromatech is a space where innovation isn't just welcomed, it's celebrated."</p>
+            <footer class="blockquote-footer mt-2 text-light">Aarav Sharma, Product Manager</footer>
+          </blockquote>
+        </div>
+        <div class="carousel-item">
+          <blockquote class="blockquote text-center">
+            <p class="mb-0 fs-5 text-white">"There’s no better place to grow as a developer and be part of something meaningful."</p>
+            <footer class="blockquote-footer mt-2 text-light">Rahul Thorat, Devloper</footer>
+          </blockquote>
+        </div>
+        <div class="carousel-item">
+          <blockquote class="blockquote text-center">
+            <p class="mb-0 fs-5 text-white">"Join us to build teams that build the future."</p>
+            <footer class="blockquote-footer mt-2 text-light">Priya Hande, HR</footer>
+          </blockquote>
+        </div>
+        <div class="carousel-item">
+          <blockquote class="blockquote text-center">
+            <p class="mb-0 fs-5 text-white">"There’s no better place to grow as a leader and drive meaningful business impact"</p>
+            <footer class="blockquote-footer mt-2 text-light">Naresh , business Developer  </footer>
+          </blockquote>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#cultureQuotes" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#cultureQuotes" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- Bright Future Section -->
+<section class="future-section text-center py-5" style="background-color: #001a35;">
+  <div class="container">
+    <h2 class="text-white">A Bright Future with Us</h2>
+    <p class="mt-3 text-light">
+      Join a dynamic, innovative, and supportive environment where you can grow your skills and make a real impact.
+      We value creativity, collaboration, and a commitment to excellence.
+    </p>
+  </div>
+</section>
+
+<!-- AOS CSS & JS -->
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    once: true,
+    duration: 800,
+    offset: 100
+  });
+</script>
+   
+<style>
+/* General Styling */
+.contact-map-section {
+    background: #f8f9fa;
+    padding: 40px 15px;
+}
+
+/* Contact Info Styling */
+.contact-info p, 
+.contact-info a {
+    font-size: 1rem;
+    color: #212529;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+}
+
+/* Office Address */
+.office-address {
+    margin-top: 10px;
+    font-size: 0.95rem;
+}
+
+/* Footer Styling */
+.footer {
+    font-size: 0.95rem;
+}
+
+.footer h5 {
+    font-size: 1.1rem;
+}
+
+/* Scroll to Top Button */
+.scroll-to-top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #efeeea00;
+    color: #000;
+    border: none;
+    padding: 10px 14px;
+    font-size: 1.4rem;
+    cursor: pointer;
+    border-radius: 50%;
+    display: none;
+    transition: all 0.3s ease;
+    z-index: 9999;
+}
+
+.scroll-to-top:hover {
+    background: #41310200;
+}
+
+/* Responsive Design */
+@media (max-width: 968px) {
+    .contact-info {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    .footer .row {
+        text-align: center;
+    }
+    .footer .col-md-4 {
+        margin-bottom: 20px;
+    }
+    .footer h5 {
+        margin-bottom: 10px;
+    }
+}
+</style>
+
+<div class="contact-map-section">
+    <!-- Contact Info -->
+    <div class="contact-info text-center text-md-start mb-4">
+        <p>Email: 
+            <a href="mailto:hr@cybromatechtechnology.com">hr@cybromatechtechnology.com</a>
+            <br>
+            <a href="mailto:info@cybromatechtechnology.com">info@cybromatechtechnology.com</a>
+        </p>
+        <p>Mobile: 860-000-8244 / 860-000-8241</p>
+        <div class="office-address">
+            <p>Office Address: Office No-4, Fourth Floor, Tower-1, Marisoft IT Park, Near Marigold Complex, Kalyani Nagar, Pune, MH (India), 411014</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer bg-primary text-light pt-5 pb-4">
+        <div class="container">
+            <div class="row gy-4">
+                <!-- Quick Links -->
+                <div class="col-md-4">
+                    <h5 class="text-uppercase fw-bold mb-3 text-warning">Get to Know Us</h5>
+                    <ul class="list-unstyled">
+                        <li><a class="text-light text-decoration-none d-block mb-1" href="index.html">Home</a></li>
+                        <li><a class="text-light text-decoration-none d-block mb-1" href="about.html">About</a></li>
+                        <li><a class="text-light text-decoration-none d-block mb-1" href="services.html">Services</a></li>
+                        <li><a class="text-light text-decoration-none d-block mb-1" href="career.html">Career</a></li>
+                        <li><a class="text-light text-decoration-none d-block" href="ContactUS.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div class="col-md-4">
+                    <h5 class="text-uppercase fw-bold mb-3 text-warning">Our Services</h5>
+                    <ul class="list-unstyled">
+                        <li><a class="text-light text-decoration-none d-block mb-1" href="#">Website & Software Development</a></li>
+                        <li><a class="text-light text-decoration-none d-block mb-1" href="#">Mobile App Development</a></li>
+                        <li><a class="text-light text-decoration-none d-block mb-1" href="#">AI & Automation Solutions</a></li>
+                        <li><a class="text-light text-decoration-none d-block" href="#">Cloud Services & DevOps</a></li>
+                    </ul>
+                </div>
+
+                <!-- Industries -->
+                <div class="col-md-4">
+                    <h5 class="text-uppercase fw-bold mb-3 text-warning">Industries</h5>
+                    <ul class="list-unstyled">
+                        <li><a class="text-light text-decoration-none d-block mb-1" href="#">Banking & Financial Services</a></li>
+                        <li><a class="text-light text-decoration-none d-block mb-1" href="#">Health Care</a></li>
+                        <li><a class="text-light text-decoration-none d-block mb-1" href="#">Software & Hi-Tech</a></li>
+                        <li><a class="text-light text-decoration-none d-block" href="#">Telecom & Media</a></li>
+                    </ul>
+                </div>
+
+                <!-- Extra Services -->
+                <div class="col-md-4">
+                    <h5 class="text-uppercase fw-bold mb-3 text-warning"></h5>
+                    <ul class="list-unstyled">
+                        <li><a class="text-light text-decoration-none d-block mb-1" href="#">Consulting</a></li>
+                        <li><a class="text-light text-decoration-none d-block mb-1" href="#">Application Development & Management</a></li>
+                        <li><a class="text-light text-decoration-none d-block mb-1" href="#">Enterprise IT Security</a></li>
+                        <li><a class="text-light text-decoration-none d-block mb-1" href="#">Data & Analytics</a></li>
+                        <li><a class="text-light text-decoration-none d-block" href="#">Open Source Hub</a></li>
+                    </ul>
+                </div>
+
+                <!-- Social Media -->
+                <div class="col-md-4 text-md-end text-center">
+                    <h5 class="text-uppercase fw-bold mb-3 text-warning">Follow Us</h5>
+                    <div class="d-flex justify-content-md-end justify-content-center gap-3">
+                        <a href="https://www.instagram.com/cybromatechtechnology/?igsh=MTFpc3kycmNleWJ2MA%3D%3D#" target="_blank" aria-label="Instagram">
+                            <i class="bi bi-instagram fs-4 text-danger"></i>
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=61564191154132&sk=about" target="_blank" aria-label="Facebook">
+                            <i class="bi bi-facebook fs-4 text-info"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/company/cybromatech-technology-pune/" target="_blank" aria-label="LinkedIn">
+                            <i class="bi bi-linkedin fs-4 text-light"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="bg-light mt-4">
+            <div class="text-center pt-2">
+                <p class="mb-0 small">&copy; 2024 <strong>Cybromatech Technology Pvt Ltd.</strong> All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+</div>
+
+<!-- Scroll to Top Button -->
+<button class="scroll-to-top" id="scrollToTopBtn">↑</button>
+
+<script>
+let scrollToTopBtn = document.getElementById("scrollToTopBtn");
+window.onscroll = function() {
+    if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+        scrollToTopBtn.style.display = "block";
+    } else {
+        scrollToTopBtn.style.display = "none";
+    }
+};
+scrollToTopBtn.addEventListener("click", function() {
+    window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+    });
+});
+</script>
+
+
+   <script src="https://cdn.botpress.cloud/webchat/v3.2/inject.js" defer></script>
+  <script src="https://files.bpcontent.cloud/2025/07/16/11/20250716111425-92TIN3JE.js" defer></script>
+
+</body>
+</html>
